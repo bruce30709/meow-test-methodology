@@ -1,6 +1,6 @@
 # 喵實測（Meow Test Lab）SDD 規格與公開開發時間軸
 
-> 快照更新日期：**2026-12-03** ｜ 真實 Git 提交總數：**196** 筆 ｜ 現有目錄商品數：**60** 款（深度口碑分析 **57** 款） ｜ [返回評分原理總覽](./README.md)
+> 快照更新日期：**2026-12-03** ｜ 真實 Git 提交總數：**197** 筆 ｜ 現有目錄商品數：**60** 款（深度口碑分析 **57** 款） ｜ [返回評分原理總覽](./README.md)
 
 本文件公開 **《喵實測》([meowtestlab.com](https://meowtestlab.com))** 從構想到上線所採用的 **Spec-Driven Development（SDD，規格驅動開發）** 核心設計紀錄，以及由主倉庫真實產出的完整 Git 提交時間軸（含去識別化隱私保護處理）。
 
@@ -49,11 +49,13 @@
 | `2026-11-02T22:56:37+08:00` | 主倉庫第一筆 Git Baseline 提交，正式進入版本控制與 SDD 迭代 | Git Commit `222ce34` |
 | `2026-11-03T22:45:56+08:00` | 建立 GitHub 主開發倉庫，持續進行演算法、MOA 核對與資安規格落地 | GitHub Repository 建立紀錄（`2026-11-03T14:45:56Z`） |
 | `2026-11-20T08:55:56+08:00` | 建立本公開開源方法論倉庫（`meow-test-methodology`），對外揭露公式與稽核來源 | GitHub Public Repo 建立紀錄（`2026-11-20T00:55:56Z`） |
-| `2026-12-03` | 公開完整 SDD 規格紀錄、非營利承諾與 **196** 筆真實 Git 時間軸 | `scripts/export-methodology-docs.mjs` 自動產出 |
+| `2026-12-03` | 公開完整 SDD 規格紀錄、非營利承諾與 **197** 筆真實 Git 時間軸 | `scripts/export-methodology-docs.mjs` 自動產出 |
+
+> 歡迎理性交流：若對早期開發紀錄、SDD 規格或評分公式有任何指教、核對需求或合作討論，歡迎透過站內聯絡窗口（[meowtestlab.com/contact](https://meowtestlab.com/contact)，送出後將直接通知站長）或於本倉庫發起 [GitHub Issue](https://github.com/bruce30709/meow-test-methodology/issues) 交流。
 
 ---
 
-## 四、完整真實 Git 開發時間軸（共 196 筆提交，按時間正序排列）
+## 四、完整真實 Git 開發時間軸（共 197 筆提交，按時間正序排列）
 
 > 說明：以下清單由 `git log --reverse --format=%H|%h|%aI|%s` 直接匯出；為遵守資安與隱私最小揭露原則，個人信箱、資料庫識別碼、分潤參數與本機路徑已自動替換為安全佔位符（如 `[admin-email]`、`[redacted-db-ref]`）。
 
@@ -255,3 +257,4 @@
 | 194 | `2026-12-03T15:21:43+08:00` | `8877c55` (`8877c55a249e`) | docs(mission): add nonprofit surplus pledge and SDD Git timeline export |
 | 195 | `2026-12-03T15:35:06+08:00` | `15edfc4` (`15edfc4a43ba`) | docs(sdd): add verified June 2026 early pet-tech ideation Git milestone |
 | 196 | `2026-12-03T15:42:20+08:00` | `97aa503` (`97aa5036bc64`) | feat(docs): include momo and Dcard audit tables in methodology export |
+| 197 | `2026-12-03T15:45:23+08:00` | `b46cbbf` (`b46cbbf2b694`) | docs(sdd): add privacy-safe contact and discussion guide to timeline |

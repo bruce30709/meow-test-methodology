@@ -7,6 +7,7 @@
 本文件庫專門公開 **《喵實測》([meowtestlab.com](https://meowtestlab.com))** 的評分公式、維度權重、台灣法規合規原則與各品項社群查驗存證紀錄，方便飼主免下載直接於瀏覽器線上核對。
 
 > **快速檢視：**
+> - [SDD 規格與完整真實 Git 開發時間軸（含非營利承諾與起心動念）](./DEVELOPMENT_TIMELINE_AND_SDD.md)
 > - [免費公開 REST API & Remote MCP Server 串接文件（給 AI 助理／開發者）](./API_AND_MCP.md)
 > - [完整查驗存證總表（PTT 原文連結、Yahoo 賣場對照、社群口碑歸納）](./AUDIT_EVIDENCE.md)
 > - [社群口碑結構化統計表格（線上可搜尋 CSV）](./data/community-insights-summary.csv)

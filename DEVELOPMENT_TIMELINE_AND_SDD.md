@@ -1,6 +1,6 @@
 # 喵實測（Meow Test Lab）SDD 規格與公開開發時間軸
 
-> 快照更新日期：**2026-12-03** ｜ 真實 Git 提交總數：**194** 筆 ｜ 現有目錄商品數：**60** 款（深度口碑分析 **57** 款） ｜ [返回評分原理總覽](./README.md)
+> 快照更新日期：**2026-12-03** ｜ 真實 Git 提交總數：**195** 筆 ｜ 現有目錄商品數：**60** 款（深度口碑分析 **57** 款） ｜ [返回評分原理總覽](./README.md)
 
 本文件公開 **《喵實測》([meowtestlab.com](https://meowtestlab.com))** 從構想到上線所採用的 **Spec-Driven Development（SDD，規格驅動開發）** 核心設計紀錄，以及由主倉庫真實產出的完整 Git 提交時間軸（含去識別化隱私保護處理）。
 
@@ -44,15 +44,16 @@
 
 | 時間 (ISO-8601 / UTC+8) | 里程碑說明 | 佐證來源 |
 | :--- | :--- | :--- |
+| `2026-06-24T10:05:31+08:00` | 早期寵物科技與養貓痛點探索啟動（2026 年 6 月至 8 月於個人私有倉庫累積前期構想與多筆 Git 開發紀錄，當時尚未正式對外上線《喵實測》Web 平台） | 站長 GitHub 私有寵物專案建立與早期 Git 提交紀錄（`2026-06-24T02:05:31Z` 起，未公開私有庫細節） |
 | `2026-11-02T07:17:46+08:00` | 最早期 Next.js 原型檔案建立（包含初期商品 API 與頁面雛型） | 原型歸檔 `meow-test.zip` 內部最早條目時間戳記 |
 | `2026-11-02T22:56:37+08:00` | 主倉庫第一筆 Git Baseline 提交，正式進入版本控制與 SDD 迭代 | Git Commit `222ce34` |
 | `2026-11-03T22:45:56+08:00` | 建立 GitHub 主開發倉庫，持續進行演算法、MOA 核對與資安規格落地 | GitHub Repository 建立紀錄（`2026-11-03T14:45:56Z`） |
 | `2026-11-20T08:55:56+08:00` | 建立本公開開源方法論倉庫（`meow-test-methodology`），對外揭露公式與稽核來源 | GitHub Public Repo 建立紀錄（`2026-11-20T00:55:56Z`） |
-| `2026-12-03` | 公開完整 SDD 規格紀錄、非營利承諾與 **194** 筆真實 Git 時間軸 | `scripts/export-methodology-docs.mjs` 自動產出 |
+| `2026-12-03` | 公開完整 SDD 規格紀錄、非營利承諾與 **195** 筆真實 Git 時間軸 | `scripts/export-methodology-docs.mjs` 自動產出 |
 
 ---
 
-## 四、完整真實 Git 開發時間軸（共 194 筆提交，按時間正序排列）
+## 四、完整真實 Git 開發時間軸（共 195 筆提交，按時間正序排列）
 
 > 說明：以下清單由 `git log --reverse --format=%H|%h|%aI|%s` 直接匯出；為遵守資安與隱私最小揭露原則，個人信箱、資料庫識別碼、分潤參數與本機路徑已自動替換為安全佔位符（如 `[admin-email]`、`[redacted-db-ref]`）。
 
@@ -252,3 +253,4 @@
 | 192 | `2026-12-03T14:32:26+08:00` | `9100a84` (`9100a846d95e`) | feat(evidence): add Dcard Pet Board harvester and integrate into pipeline and UI |
 | 193 | `2026-12-03T15:19:58+08:00` | `b55ff7a` (`b55ff7a47904`) | chore(affiliate): bind hills-salmon momo and Shopee official mall shortlinks |
 | 194 | `2026-12-03T15:21:43+08:00` | `8877c55` (`8877c55a249e`) | docs(mission): add nonprofit surplus pledge and SDD Git timeline export |
+| 195 | `2026-12-03T15:35:06+08:00` | `15edfc4` (`15edfc4a43ba`) | docs(sdd): add verified June 2026 early pet-tech ideation Git milestone |

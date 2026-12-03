@@ -1,6 +1,6 @@
 # 喵實測（Meow Test Lab）SDD 規格與公開開發時間軸
 
-> 快照更新日期：**2026-12-03** ｜ 真實 Git 提交總數：**197** 筆 ｜ 現有目錄商品數：**60** 款（深度口碑分析 **57** 款） ｜ [返回評分原理總覽](./README.md)
+> 快照更新日期：**2026-12-03** ｜ 真實 Git 提交總數：早期探索 **70** 筆 ＋ Web 平台 **198** 筆（累計 **268** 筆） ｜ 現有目錄商品數：**60** 款（深度口碑分析 **57** 款） ｜ [返回評分原理總覽](./README.md)
 
 本文件公開 **《喵實測》([meowtestlab.com](https://meowtestlab.com))** 從構想到上線所採用的 **Spec-Driven Development（SDD，規格驅動開發）** 核心設計紀錄，以及由主倉庫真實產出的完整 Git 提交時間軸（含去識別化隱私保護處理）。
 
@@ -44,18 +44,97 @@
 
 | 時間 (ISO-8601 / UTC+8) | 里程碑說明 | 佐證來源 |
 | :--- | :--- | :--- |
-| `2026-06-24T10:05:31+08:00` | 早期寵物科技與養貓痛點探索啟動（2026 年 6 月至 8 月於個人私有倉庫累積前期構想與多筆 Git 開發紀錄，當時尚未正式對外上線《喵實測》Web 平台） | 站長 GitHub 私有寵物專案建立與早期 Git 提交紀錄（`2026-06-24T02:05:31Z` 起，未公開私有庫細節） |
+| `2026-06-24T01:38:44+08:00` | 早期寵物科技與養貓痛點探索啟動（2026-06-24 至 2026-08-23 於個人私有實驗倉庫累積 **70** 筆 Git 開發紀錄，當時尚未正式對外上線《喵實測》Web 平台；於 2026-08-23 完成商業化可行性評估後轉向開發 Web 評測平台） | 前期私有實驗專案早期 Git 提交紀錄（`6d2249c` 起，已去識別化） |
 | `2026-11-02T07:17:46+08:00` | 最早期 Next.js 原型檔案建立（包含初期商品 API 與頁面雛型） | 原型歸檔 `meow-test.zip` 內部最早條目時間戳記 |
 | `2026-11-02T22:56:37+08:00` | 主倉庫第一筆 Git Baseline 提交，正式進入版本控制與 SDD 迭代 | Git Commit `222ce34` |
 | `2026-11-03T22:45:56+08:00` | 建立 GitHub 主開發倉庫，持續進行演算法、MOA 核對與資安規格落地 | GitHub Repository 建立紀錄（`2026-11-03T14:45:56Z`） |
 | `2026-11-20T08:55:56+08:00` | 建立本公開開源方法論倉庫（`meow-test-methodology`），對外揭露公式與稽核來源 | GitHub Public Repo 建立紀錄（`2026-11-20T00:55:56Z`） |
-| `2026-12-03` | 公開完整 SDD 規格紀錄、非營利承諾與 **197** 筆真實 Git 時間軸 | `scripts/export-methodology-docs.mjs` 自動產出 |
+| `2026-12-03` | 公開完整 SDD 規格紀錄、非營利承諾與累計 **268** 筆真實 Git 時間軸 | `scripts/export-methodology-docs.mjs` 自動產出 |
 
 > 歡迎理性交流：若對早期開發紀錄、SDD 規格或評分公式有任何指教、核對需求或合作討論，歡迎透過站內聯絡窗口（[meowtestlab.com/contact](https://meowtestlab.com/contact)，送出後將直接通知站長）或於本倉庫發起 [GitHub Issue](https://github.com/bruce30709/meow-test-methodology/issues) 交流。
 
 ---
 
-## 四、完整真實 Git 開發時間軸（共 197 筆提交，按時間正序排列）
+## 四、早期寵物科技探索階段真實 Git 時間軸（2026-06 至 2026-08，共 70 筆，私有實驗專案・已去識別化）
+
+> 說明：以下為網站正式上線前，站長於 2026 年 6 月至 8 月探索寵物健康監測軟硬體可行性期間的真實私有倉庫 Git 提交紀錄（已同步於 2026-08-23 完成評估並轉向開發《喵實測》Web 評測平台）。為遵守隱私與資安最小揭露原則，原始私有專案／裝置名稱、分支代號與競品名稱均已替換為去識別化佔位符（如 `[早期寵物穿戴裝置]`、`[市面競品案例]`、`[private-branch]`）。
+
+| # | 提交時間 (ISO-8601) | 探索模組 | Commit SHA | 提交摘要（已去識別化） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | `2026-06-24T01:38:44+08:00` | 硬體／韌體探索 | `6d2249c` (`6d2249cd02b1`) | feat: add project scaffold with empty stubs |
+| 2 | `2026-06-24T01:46:03+08:00` | 硬體／韌體探索 | `7668937` (`766893717543`) | fix: add .gitignore, fix BLE buffer count, raise stack sizes |
+| 3 | `2026-06-24T01:47:48+08:00` | 硬體／韌體探索 | `f4dc65c` (`f4dc65c7193c`) | feat: add BLE GATT header files with packed structs and UUIDs |
+| 4 | `2026-06-24T01:53:18+08:00` | 硬體／韌體探索 | `25ba42e` (`25ba42ec1e4b`) | fix: use int8_t for rssi, add device_state enum |
+| 5 | `2026-06-24T01:57:31+08:00` | 硬體／韌體探索 | `bf643d1` (`bf643d1119cf`) | test: add struct size assertions for all BLE GATT payloads |
+| 6 | `2026-06-24T02:09:33+08:00` | 硬體／韌體探索 | `a2d130a` (`a2d130a405da`) | feat: implement BLE connection manager with advertising, MTU, PHY |
+| 7 | `2026-06-24T02:14:00+08:00` | 硬體／韌體探索 | `6c15919` (`6c1591992a03`) | fix: log BLE API errors, guard advertising against EALREADY |
+| 8 | `2026-06-24T02:16:36+08:00` | 硬體／韌體探索 | `fc34a4c` (`fc34a4ce9b72`) | feat: implement [早期寵物穿戴裝置] GATT service with all 6 characteristics |
+| 9 | `2026-06-24T02:23:16+08:00` | 硬體／韌體探索 | `a45b1e9` (`a45b1e95ee53`) | fix: CCCD reset on connect, cmd offset guard, g_config mutex |
+| 10 | `2026-06-24T02:25:14+08:00` | 硬體／韌體探索 | `50cbe5f` (`50cbe5f1241d`) | feat: main init sequence and stub workqueue data pump |
+| 11 | `2026-06-24T02:32:26+08:00` | 硬體／韌體探索 | `e520988` (`e520988a8930`) | fix: raise workqueue stack to 3072, clarify main return semantics |
+| 12 | `2026-06-24T02:38:27+08:00` | 硬體／韌體探索 | `f65959f` (`f65959f91a56`) | fix: advertising log in else branch, document GATT client and sync time limits |
+| 13 | `2026-06-24T10:05:22+08:00` | 硬體／韌體探索 | `735d64a` (`735d64a85ada`) | docs: add README and design/plan documents |
+| 14 | `2026-06-24T10:23:35+08:00` | 硬體／韌體探索 | `d5a7f8a` (`d5a7f8ab6ec4`) | docs: reframe positioning architecture and product value |
+| 15 | `2026-06-24T10:54:44+08:00` | 硬體／韌體探索 | `f35a691` (`f35a691ce6bd`) | feat: advertise [早期寵物穿戴裝置] Service UUID for cross-platform scanning |
+| 16 | `2026-06-24T11:37:05+08:00` | 行動端 App 探索 | `9064584` (`90645843b120`) | docs: add [早期寵物穿戴裝置] companion app design spec |
+| 17 | `2026-06-24T11:52:20+08:00` | 行動端 App 探索 | `727abed` (`727abedec761`) | docs: add implementation plan |
+| 18 | `2026-06-24T11:59:51+08:00` | 行動端 App 探索 | `1214037` (`1214037dde68`) | chore: scaffold Flutter project with BLE/riverpod/chart deps |
+| 19 | `2026-06-24T12:00:19+08:00` | 行動端 App 探索 | `2fbe144` (`2fbe1445096e`) | feat: add PCS UUIDs and packet enums |
+| 20 | `2026-06-24T12:02:16+08:00` | 行動端 App 探索 | `178e265` (`178e26511c8b`) | feat: read-model codecs (health/location/behavior/status) with tests |
+| 21 | `2026-06-24T12:03:01+08:00` | 行動端 App 探索 | `3f5a38e` (`3f5a38e339a1`) | feat: write-model codecs (command/config) with tests |
+| 22 | `2026-06-24T12:03:41+08:00` | 行動端 App 探索 | `af8a7d4` (`af8a7d478079`) | feat: BLE service layer wrapping flutter_blue_plus |
+| 23 | `2026-06-24T12:04:12+08:00` | 行動端 App 探索 | `47c0d21` (`47c0d216245a`) | feat: Riverpod collar controller with tested byte->model logic |
+| 24 | `2026-06-24T12:04:52+08:00` | 行動端 App 探索 | `770af49` (`770af492290f`) | feat: scan screen with service-UUID filtered scanning |
+| 25 | `2026-06-24T12:06:27+08:00` | 行動端 App 探索 | `bfd9eee` (`bfd9eee1c5d3`) | feat: dashboard with characteristic cards, hr chart, command and config panels |
+| 26 | `2026-06-24T12:07:00+08:00` | 行動端 App 探索 | `25d8c26` (`25d8c2642589`) | feat: add Android and iOS Bluetooth permissions |
+| 27 | `2026-06-24T12:07:41+08:00` | 行動端 App 探索 | `769b066` (`769b0669921d`) | docs: add README |
+| 28 | `2026-06-25T14:10:22+08:00` | 硬體／韌體探索 | `443a274` (`443a27403c4d`) | docs: add wiring diagram for EVM-BT40 + LIS3DH + DS18B20 |
+| 29 | `2026-06-25T14:17:32+08:00` | 硬體／韌體探索 | `9f87a3a` (`9f87a3a394e7`) | docs: add PNG wiring diagram |
+| 30 | `2026-06-25T14:36:21+08:00` | 硬體／韌體探索 | `7c401b4` (`7c401b47d5c9`) | Add detailed wiring diagram with physical pin locations |
+| 31 | `2026-06-25T14:51:23+08:00` | 硬體／韌體探索 | `2905cb6` (`2905cb664e4c`) | Fix Chinese text rendering: use Microsoft JhengHei font |
+| 32 | `2026-06-25T15:02:44+08:00` | 硬體／韌體探索 | `ea8872b` (`ea8872b2cb6e`) | Redesign detailed wiring diagram: fix overlaps, more spacing |
+| 33 | `2026-06-25T16:00:24+08:00` | 硬體／韌體探索 | `d3003e5` (`d3003e5a8e43`) | feat(sensors): implement LIS3DH + DS18B20 real sensor support |
+| 34 | `2026-06-25T16:01:01+08:00` | 行動端 App 探索 | `abde217` (`abde217284de`) | feat(ui): show health values conditionally based on sensor validity flags |
+| 35 | `2026-06-29T14:09:55+08:00` | 硬體／韌體探索 | `23c6cc2` (`23c6cc2bdc41`) | docs: add wiring diagram for ADXL345 + MAX30100 + DS18B20 |
+| 36 | `2026-06-29T14:41:18+08:00` | 硬體／韌體探索 | `f6ba57d` (`f6ba57d449ed`) | docs: add breadboard top-view layout diagram |
+| 37 | `2026-06-29T15:35:53+08:00` | 硬體／韌體探索 | `3d690e8` (`3d690e87d8f4`) | docs: thin down wire stroke widths in breadboard diagram |
+| 38 | `2026-07-18T18:47:51+08:00` | 硬體／韌體探索 | `af9cdfc` (`af9cdfc71fee`) | docs: add dupont wire type reference to breadboard diagram |
+| 39 | `2026-07-18T21:00:42+08:00` | 硬體／韌體探索 | `006a8af` (`006a8afa14d5`) | docs: reorient breadboard power rails to vertical side placement |
+| 40 | `2026-07-18T23:15:37+08:00` | 硬體／韌體探索 | `b52fa8c` (`b52fa8cb98c6`) | docs: enforce one-wire-per-hole convention in breadboard diagram |
+| 41 | `2026-07-19T23:29:15+08:00` | 行動端 App 探索 | `bdd7c21` (`bdd7c21555e5`) | feat: add in-app debug log and harden BLE layer |
+| 42 | `2026-07-19T23:52:28+08:00` | 行動端 App 探索 | `17b8a9e` (`17b8a9ea61a4`) | ci: add GitHub Actions workflow to build and release APK |
+| 43 | `2026-07-22T02:05:22+08:00` | 硬體／韌體探索 | `cb962e5` (`cb962e5e7a1b`) | feat(sensors): add MAX30100 HR/SpO2 + fix ADXL345 fetch handling |
+| 44 | `2026-07-22T02:52:28+08:00` | 硬體／韌體探索 | `578bf10` (`578bf1067b50`) | feat(max30100): 加接觸偵測，未貼皮膚時 HR/SpO2 歸零 |
+| 45 | `2026-07-22T03:17:25+08:00` | 硬體／韌體探索 | `f6980da` (`f6980da63545`) | tune(max30100): IR LED 電流 50mA→27.1mA，避免訊號飽和削頂 |
+| 46 | `2026-07-28T01:52:57+08:00` | 硬體／韌體探索 | `87efb0d` (`87efb0db4f0e`) | feat(ble): raw XYZ motion characteristic + 1 Hz health notify |
+| 47 | `2026-07-28T01:52:57+08:00` | 硬體／韌體探索 | `3fe0506` (`3fe0506d883c`) | fix(sensors): ADXL345 at 0x1d + MAX30100 brownout self-heal |
+| 48 | `2026-07-28T02:41:46+08:00` | 行動端 App 探索 | `a67f4e3` (`a67f4e30b17a`) | feat(app): live XYZ accel display + phone GPS location |
+| 49 | `2026-07-28T02:57:59+08:00` | 硬體／韌體探索 | `e66b54f` (`e66b54fcc606`) | feat(sensors): real-time temperature via dedicated health workqueue |
+| 50 | `2026-08-09T23:58:47+08:00` | 硬體／韌體探索 | `5e4ed14` (`5e4ed14177a5`) | fix(sensors): correct ADXL345 Z axis, bound HR, add PPG diagnostics |
+| 51 | `2026-08-10T00:41:19+08:00` | 硬體／韌體探索 | `1820be9` (`1820be9ab569`) | feat(max30100): signal quality metric, LED_CONF self-heal, register readback |
+| 52 | `2026-08-10T01:07:15+08:00` | 硬體／韌體探索 | `b90d0d6` (`b90d0d612d2f`) | fix(max30100): discard signal quality windows that span a DC step |
+| 53 | `2026-08-10T01:33:20+08:00` | 硬體／韌體探索 | `6485b76` (`6485b76e1635`) | fix(max30100): reject spurious peaks by amplitude, not just timing |
+| 54 | `2026-08-10T01:59:13+08:00` | 硬體／韌體探索 | `081c381` (`081c3810345b`) | fix(max30100): score signal quality on cardiac periodicity, not smoothness |
+| 55 | `2026-08-10T21:38:43+08:00` | 硬體／韌體探索 | `1fd5aa1` (`1fd5aa1b4eeb`) | feat(sensors): stream raw 100 Hz accelerometer for the BCG experiment |
+| 56 | `2026-08-12T00:53:02+08:00` | 硬體／韌體探索 | `7fe4e21` (`7fe4e2148ae2`) | fix(sensors): raise ADXL345 resolution from 31 mg to 3.9 mg per LSB |
+| 57 | `2026-08-23T19:51:28+08:00` | 硬體／韌體探索 | `284b3ea` (`284b3ea594db`) | docs: add project status and commercialization gap report |
+| 58 | `2026-08-23T20:03:53+08:00` | 硬體／韌體探索 | `668ccb5` (`668ccb558ad0`) | docs: add accelerometer BCG heart-rate feasibility assessment |
+| 59 | `2026-08-23T20:08:40+08:00` | 硬體／韌體探索 | `d13c480` (`d13c4805ffbf`) | docs: add market research on pet heart-rate wearable feasibility |
+| 60 | `2026-08-23T20:50:37+08:00` | 硬體／韌體探索 | `0a9e7a4` (`0a9e7a429f46`) | docs: add [市面競品案例] case study, sharpen commercialization recommendation |
+| 61 | `2026-08-23T20:59:48+08:00` | 硬體／韌體探索 | `d48bde4` (`d48bde41339e`) | Merge pull request #2 from [private-branch] |
+| 62 | `2026-08-23T21:19:01+08:00` | 硬體／韌體探索 | `75a9442` (`75a9442ed8bd`) | docs: fix duplicated sentence in section 6 |
+| 63 | `2026-08-23T21:25:38+08:00` | 硬體／韌體探索 | `6189510` (`6189510ee01e`) | docs: add detailed [市面競品案例] spec/architecture comparison table |
+| 64 | `2026-08-23T21:33:44+08:00` | 硬體／韌體探索 | `c15a433` (`c15a433fb523`) | Merge pull request #3 from [private-branch] |
+| 65 | `2026-08-23T21:43:39+08:00` | 硬體／韌體探索 | `75c33aa` (`75c33aa065e3`) | docs: add companion app overview and correct app status |
+| 66 | `2026-08-23T21:45:23+08:00` | 硬體／韌體探索 | `77e50c8` (`77e50c8ad216`) | docs: add companion app overview, correct app status (#4) |
+| 67 | `2026-08-23T21:47:08+08:00` | 硬體／韌體探索 | `94d18e4` (`94d18e478a71`) | docs: fix breadboard wiring diagram layout issues (#5) |
+| 68 | `2026-08-23T21:56:24+08:00` | 行動端 App 探索 | `25dc07f` (`25dc07f20837`) | feat: in-app debug log, BLE hardening, XYZ + phone GPS display (#1) |
+| 69 | `2026-08-23T22:37:24+08:00` | 硬體／韌體探索 | `2384472` (`23844724abfd`) | tools: add BCG capture/analysis scripts for the IMU feasibility check |
+| 70 | `2026-08-23T23:27:59+08:00` | 硬體／韌體探索 | `aacdc8c` (`aacdc8ce8ea7`) | Merge pull request #6 from [private-branch] |
+
+---
+
+## 五、《喵實測》Web 平台完整真實 Git 開發時間軸（2026-11 至今，共 198 筆提交，按時間正序排列）
 
 > 說明：以下清單由 `git log --reverse --format=%H|%h|%aI|%s` 直接匯出；為遵守資安與隱私最小揭露原則，個人信箱、資料庫識別碼、分潤參數與本機路徑已自動替換為安全佔位符（如 `[admin-email]`、`[redacted-db-ref]`）。
 
@@ -258,3 +337,4 @@
 | 195 | `2026-12-03T15:35:06+08:00` | `15edfc4` (`15edfc4a43ba`) | docs(sdd): add verified June 2026 early pet-tech ideation Git milestone |
 | 196 | `2026-12-03T15:42:20+08:00` | `97aa503` (`97aa5036bc64`) | feat(docs): include momo and Dcard audit tables in methodology export |
 | 197 | `2026-12-03T15:45:23+08:00` | `b46cbbf` (`b46cbbf2b694`) | docs(sdd): add privacy-safe contact and discussion guide to timeline |
+| 198 | `2026-12-03T15:50:21+08:00` | `67b56d1` (`67b56d15f30a`) | docs(sdd): add 70 de-identified June-Aug 2026 early pet-tech Git commits to timeline |

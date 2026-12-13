@@ -14,7 +14,11 @@ def fetch_json(url: str, method: str = "GET", payload: dict | None = None) -> tu
         url,
         data=data,
         method=method,
-        headers={"Content-Type": "application/json", "Accept": "application/json"},
+        headers={
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "User-Agent": "MeowTestLab-Verifier/1.0 (+https://meowtestlab.com)",
+        },
     )
     try:
         with urllib.request.urlopen(req, timeout=20) as resp:
@@ -63,7 +67,10 @@ def main() -> int:
     print("[PASS] POST /api/v1/visits/summarize -> rejects 15-digit chip with 400")
 
     # 5. SVG Badge
-    req = urllib.request.Request(f"{base}/api/v1/badge/farmina-nd.svg")
+    req = urllib.request.Request(
+        f"{base}/api/v1/badge/farmina-nd.svg",
+        headers={"User-Agent": "MeowTestLab-Verifier/1.0 (+https://meowtestlab.com)"},
+    )
     with urllib.request.urlopen(req, timeout=20) as resp:
         svg_text = resp.read().decode("utf-8")
         assert resp.status == 200 and "<svg" in svg_text

@@ -1,6 +1,6 @@
 # 喵實測（Meow Test Lab）SDD 規格與公開開發時間軸
 
-> 快照更新日期：**2026-12-03** ｜ 真實 Git 提交總數：共 **269** 筆（含前期私有專案 **70** 筆 ＋ Web 平台 **199** 筆） ｜ 現有目錄商品數：**60** 款（深度口碑分析 **57** 款） ｜ [返回評分原理總覽](./README.md)
+> 快照更新日期：**2026-12-03** ｜ 真實 Git 提交總數：共 **328** 筆（含前期私有專案 **70** 筆 ＋ Web 平台 **258** 筆） ｜ 現有目錄商品數：**65** 款（深度口碑分析 **62** 款） ｜ [返回評分原理總覽](./README.md)
 
 本文件公開 **《喵實測》([meowtestlab.com](https://meowtestlab.com))** 從構想到上線所採用的 **Spec-Driven Development（SDD，規格驅動開發）** 核心設計紀錄，以及完整 Git 提交時間軸（含去識別化隱私保護處理）。
 
@@ -49,13 +49,13 @@
 | `2026-11-02T22:56:37+08:00` | 主倉庫第一筆 Git Baseline 提交，正式進入版本控制與 SDD 迭代 | Git Commit `222ce34` |
 | `2026-11-03T22:45:56+08:00` | 建立 GitHub 主開發倉庫，持續進行演算法、MOA 核對與資安規格落地 | GitHub Repository 建立紀錄（`2026-11-03T14:45:56Z`） |
 | `2026-11-20T08:55:56+08:00` | 建立本公開開源方法論倉庫（`meow-test-methodology`），對外揭露公式與稽核來源 | GitHub Public Repo 建立紀錄（`2026-11-20T00:55:56Z`） |
-| `2026-12-03` | 公開完整 SDD 規格紀錄、非營利承諾與累計 **269** 筆真實 Git 時間軸 | `scripts/export-methodology-docs.mjs` 自動產出 |
+| `2026-12-03` | 公開完整 SDD 規格紀錄、非營利承諾與累計 **328** 筆真實 Git 時間軸 | `scripts/export-methodology-docs.mjs` 自動產出 |
 
 > 歡迎理性交流：若對早期開發紀錄、SDD 規格或評分公式有任何指教、核對需求或合作討論，歡迎透過站內聯絡窗口（[meowtestlab.com/contact](https://meowtestlab.com/contact)，送出後將直接通知站長）或於本倉庫發起 [GitHub Issue](https://github.com/bruce30709/meow-test-methodology/issues) 交流。
 
 ---
 
-## 四、完整真實 Git 開發時間軸（共 269 筆提交，按時間正序排列）
+## 四、完整真實 Git 開發時間軸（共 328 筆提交，按時間正序排列）
 
 > 說明：編號 #1–#70（2026-06 至 2026-08）為網站正式上線前之早期寵物領域私有專案真實 Git 時間紀錄（僅保留時間戳記與 Commit SHA，未對外上線且內容保留不公開）；編號 #71 起（2026-11 至今）為《喵實測》Web 平台由 `git log --reverse` 直接匯出之完整紀錄（個人信箱、資料庫識別碼、分潤參數與本機路徑已自動遮罩替換）。
 
@@ -330,3 +330,62 @@
 | 267 | `2026-12-03T15:45:23+08:00` | `b46cbbf` (`b46cbbf2b694`) | docs(sdd): add privacy-safe contact and discussion guide to timeline |
 | 268 | `2026-12-03T15:50:21+08:00` | `67b56d1` (`67b56d15f30a`) | docs(sdd): add 70 de-identified June-Aug 2026 early pet-tech Git commits to timeline |
 | 269 | `2026-12-03T15:54:18+08:00` | `7643b97` (`7643b9713368`) | docs(sdd): unify timeline table and redact early commit summaries |
+| 270 | `2026-12-03T16:15:46+08:00` | `3b5ed1f` (`3b5ed1f7a2b8`) | feat(radar): exclude competitor/self-replied Threads posts and expand to 7 daily queries |
+| 271 | `2026-12-03T16:49:37+08:00` | `9b91c06` (`9b91c06cad02`) | feat(seo): add Taiwan MOA long-tail lookup pages, dynamic sitemap, and shareable filter presets |
+| 272 | `2026-12-03T17:03:22+08:00` | `18988a5` (`18988a513344`) | copy(i18n): include Dcard alongside PTT across subtitles, SEO metadata, and method/terms copy |
+| 273 | `2026-12-03T19:45:46+08:00` | `d0646f4` (`d0646f45ca5b`) | ux(home,products,footer): fix filter layout, contextualize MOA links on product pages, and add FB/IG/Threads links |
+| 274 | `2026-12-03T21:25:22+08:00` | `189c63f` (`189c63fc6e3d`) | refactor(moa): remove hosted /moa directory and keep minimal official portal ID link |
+| 275 | `2026-12-04T17:25:39+08:00` | `6bb5577` (`6bb55777af28`) | feat(uat): MOA id copy-and-open link; quiz share links carry deep link + UTM |
+| 276 | `2026-12-04T17:34:48+08:00` | `bb41588` (`bb41588a6483`) | feat(uat): MOA copy product name; quiz URL state + shared view + hard kibble filter + distinct top2; nowrap clear btn |
+| 277 | `2026-12-04T23:11:56+08:00` | `485e374` (`485e3744fbab`) | feat: MOA copy model code/keyword, single retake btn, strip missing glyphs, calc date quick chips |
+| 278 | `2026-12-06T10:06:44+08:00` | `1a6c9e6` (`1a6c9e669ae5`) | feat(ux): complete full UX spec — Guest Trial, Homepage Slim, Related Cards, ShareService, Map/EN/Nav/RWD, Edge OG |
+| 279 | `2026-12-06T10:09:35+08:00` | `a72629c` (`a72629cb91ce`) | fix(ssr): extract pickRelatedProducts to server-safe lib module |
+| 280 | `2026-12-06T11:36:21+08:00` | `81534c3` (`81534c3df85b`) | feat(play): redesign Meow Lab Hunt Studio mechanics & visuals; add threads reply & /moa redirect |
+| 281 | `2026-12-06T12:21:03+08:00` | `7dd9ea6` (`7dd9ea666f66`) | feat(play): upgrade realistic canvas art & spine physics; remove bonus treat |
+| 282 | `2026-12-06T12:51:24+08:00` | `69e858c` (`69e858cfad83`) | media(social): rebuild reel7 /play video with live redesigned scenes |
+| 283 | `2026-12-06T15:17:01+08:00` | `fa04ff9` (`fa04ff96edb4`) | fix(quiz,home): enforce Stage 1 carb filter, preload card art, use SVG close icons |
+| 284 | `2026-12-06T18:34:25+08:00` | `9651c34` (`9651c34d36ce`) | style(footer): organize links into 4 balanced groups and keep social pills single-row |
+| 285 | `2026-12-06T21:56:47+08:00` | `7f93457` (`7f934577213d`) | content(chief-notes): add 22 verified hands-on product reviews |
+| 286 | `2026-12-06T22:02:18+08:00` | `daca90c` (`daca90ce3cbd`) | content(chief-notes): add Nutram, Pidan mixed, and Lady N tofu notes (27 total) |
+| 287 | `2026-12-06T22:17:23+08:00` | `9fe42dd` (`9fe42dd08854`) | feat(catalog): add 5 cat litters with affiliate links and chief notes (total 32) |
+| 288 | `2026-12-06T22:34:59+08:00` | `e81981c` (`e81981cd9ec0`) | data(evidence): crawl PTT and Yahoo evidence for 5 new cat litters |
+| 289 | `2026-12-06T22:52:59+08:00` | `aa8c55a` (`aa8c55aba610`) | fix(ui): fix /me nav active & auto-close drawer, show matched-category search labels |
+| 290 | `2026-12-06T23:40:00+08:00` | `a14c90d` (`a14c90dc1be8`) | fix(auth): prevent Supabase Web Lock deadlock and cache household across nav |
+| 291 | `2026-12-07T00:09:37+08:00` | `5211aa7` (`5211aa7ee641`) | fix(qa): resolve all 13 QA v2.0 issues across quiz, products, vs, map, home, and footer |
+| 292 | `2026-12-07T00:14:53+08:00` | `93923f0` (`93923f0e89e4`) | fix(data): align remaining orijen-six-fish DMB 21.1% references |
+| 293 | `2026-12-07T11:07:25+08:00` | `0a49d8e` (`0a49d8eb5438`) | feat(reviews): add anonymized cat trait matching & similarity badges (Stage 1) |
+| 294 | `2026-12-07T11:58:56+08:00` | `bdfc780` (`bdfc7807dd82`) | feat(radar): integrate Gemini Decision 1 pre-screening & QA gate and fix PR alert crash |
+| 295 | `2026-12-07T12:47:58+08:00` | `4ba3dae` (`4ba3daee7e11`) | feat(me): add Stage 2 personalized Top 3 picks & Cat Twin matching |
+| 296 | `2026-12-07T13:49:18+08:00` | `266c92d` (`266c92d16f07`) | fix(uat): strip twin district tags, align mobile ecom buttons, promote CatTwinHub |
+| 297 | `2026-12-07T13:59:14+08:00` | `b3d642c` (`b3d642c461d2`) | refactor(me): compact stats header, unified feature tabs, bottom logout |
+| 298 | `2026-12-07T14:18:58+08:00` | `70edb6a` (`70edb6af8743`) | feat(twins): add Q&A cat tags (Option A) and 1-shot anonymous ask box (Option B) |
+| 299 | `2026-12-07T14:29:23+08:00` | `2cf486d` (`2cf486db264f`) | style(mobile): align sub-series buy row & declutter product hero actions |
+| 300 | `2026-12-07T14:39:41+08:00` | `d6728fd` (`d6728fd17496`) | fix(ui): compact mobile product hero grid and full-width specs bar |
+| 301 | `2026-12-07T14:56:10+08:00` | `5e2ae3d` (`5e2ae3d43fe0`) | feat(icons,qa): unify whiskered cat brand icons and fix QA v2.0 findings |
+| 302 | `2026-12-07T15:06:32+08:00` | `7e2ebb8` (`7e2ebb815c78`) | fix(icons,reel5): use exact whiskered cat icon asset and upgrade reel5 to Cat Twins v2 |
+| 303 | `2026-12-07T15:26:11+08:00` | `8e408e5` (`8e408e5beb5d`) | fix(twins): match cats only without exposing owner names and fix ask label |
+| 304 | `2026-12-07T15:41:18+08:00` | `55cdc2d` (`55cdc2dc53de`) | style(home): move Fun Hub strip to top and persist/redesign My Hub filter banner |
+| 305 | `2026-12-07T15:56:22+08:00` | `4302cf6` (`4302cf6b6c7f`) | style(trivia): refine lobby layout, 2x2 topic grid, and replace SSS label |
+| 306 | `2026-12-07T19:17:03+08:00` | `1a90166` (`1a901665c44e`) | feat(ui,copy,reel5): rename to 隱藏貓友 and add brand icons to Shopee/momo/Coupang/LINE/Threads buttons |
+| 307 | `2026-12-07T19:39:33+08:00` | `97a2822` (`97a2822108c5`) | perf+feat(uat): slim JS bundle (-80% max chunk), follow cat pals + AI-moderated avatars, link icons, 66 OG PNGs |
+| 308 | `2026-12-07T19:49:55+08:00` | `02ef167` (`02ef1674ffa9`) | fix(uat): switch avatar AI moderation to gemini-3.5-flash-lite and stack mobile cat card rows |
+| 309 | `2026-12-07T19:55:11+08:00` | `c91b6b1` (`c91b6b1105b8`) | feat(uat): auto-discover Decisions API (gemini-decision-1) & isolated backup pools for avatar moderation |
+| 310 | `2026-12-07T20:04:54+08:00` | `4a30455` (`4a304558dff8`) | feat(uat): pan/zoom avatar crop modal, cat-only pal names, and confirm/leave guards |
+| 311 | `2026-12-07T20:14:12+08:00` | `714a42a` (`714a42a47781`) | feat(uat): enforce 5/day AI moderation quota, show quota badge, and animate upload progress |
+| 312 | `2026-12-07T20:16:59+08:00` | `69f71dc` (`69f71dced3ca`) | feat(uat): hydrate chief & multi-cat avatar photos cleanly in Hidden Cat Pals |
+| 313 | `2026-12-07T21:18:09+08:00` | `6cbd9e5` (`6cbd9e55f031`) | fix: exclude chief self-match in Cat Pals and move sign-out button to /me header |
+| 314 | `2026-12-07T21:28:51+08:00` | `9ef1fe1` (`9ef1fe167e7f`) | fix: use real chief cat name and allow editing cat names in /me |
+| 315 | `2026-12-08T09:14:37+08:00` | `81f1064` (`81f1064bb912`) | feat(brands,radar): add origin filters with shareable URLs and third-party comparison closing line |
+| 316 | `2026-12-08T11:56:29+08:00` | `cf45415` (`cf454153a9c2`) | fix(radar): move third-party comparison intro to opening line of Threads replies |
+| 317 | `2026-12-10T12:54:14+08:00` | `1ebfcaf` (`1ebfcaf1f5ea`) | feat(mcp): add Muse domain challenge and connector optimizations |
+| 318 | `2026-12-10T13:01:49+08:00` | `899e21d` (`899e21d76da2`) | feat(mcp): add Muse domain challenge and connector optimizations |
+| 319 | `2026-12-10T13:22:28+08:00` | `b65efc5` (`b65efc5a5998`) | feat(mcp): Muse annotations and optimizations |
+| 320 | `2026-12-10T14:56:23+08:00` | `7865122` (`78651229ce39`) | feat(mcp): add src=mcp attribution, v1 rate limit, and AI assistant card |
+| 321 | `2026-12-10T16:36:50+08:00` | `e71dc16` (`e71dc168755b`) | fix(calc): lock map tab & nowrap chips; feat(mcp): add /mcp guide and footer links |
+| 322 | `2026-12-10T17:30:28+08:00` | `9f7ee32` (`9f7ee32cb665`) | polish: mcp en i18n, green copy state, footer openapi link |
+| 323 | `2026-12-11T20:57:25+08:00` | `fcfb7b8` (`fcfb7b8b7408`) | docs(social): Muse handoff package; restore social-queue after duplicate-publish incident; record reel3 make-up publish |
+| 324 | `2026-12-11T21:03:07+08:00` | `6347550` (`6347550302d4`) | docs(social): mark daily Threads radar as disabled in Muse handoff |
+| 325 | `2026-12-12T01:50:20+08:00` | `5664545` (`566454527b69`) | chore(sync): stop weekly sync from auto-pushing; document data sources for Muse handoff |
+| 326 | `2026-12-13T23:01:59+08:00` | `7968a9e` (`7968a9ed8044`) | chore(sync): restore --push for weekly sync and update Muse handoff |
+| 327 | `2026-12-13T23:02:13+08:00` | `b908d2c` (`b908d2c6f2df`) | Merge branch 'main' into feat/spec-v14 |
+| 328 | `2026-12-13T23:13:52+08:00` | `ee4b95e` (`ee4b95e67951`) | feat(spec-v14): implement P0 recommender, adopt-check, stateless APIs, and 7-tool MCP |

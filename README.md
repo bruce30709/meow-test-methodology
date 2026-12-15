@@ -1,7 +1,7 @@
 # 喵實測（MeowTestLab）評分方法與透明存證文件庫
 
 [![官網](https://img.shields.io/badge/網站-meowtestlab.com-D04826)](https://meowtestlab.com)
-[![最後更新](https://img.shields.io/badge/存證快照-2026--12--14-116D4B)](./AUDIT_EVIDENCE.md)
+[![最後更新](https://img.shields.io/badge/存證快照-2026--12--15-116D4B)](./AUDIT_EVIDENCE.md)
 [![MCP Ready](https://img.shields.io/badge/MCP-7_Tools_HTTP-116D4B)](./API_AND_MCP.md)
 [![CI](https://github.com/bruce30709/meow-test-methodology/actions/workflows/ci.yml/badge.svg)](https://github.com/bruce30709/meow-test-methodology/actions/workflows/ci.yml)
 
@@ -85,16 +85,16 @@
 
 ---
 
-## 四、最新公開查驗存證摘要（快照：2026-12-14）
+## 四、最新公開查驗存證摘要（快照：2026-12-15）
 
 > **去識別化與滾動汰換政策**：所有社群資料已全面移除個人帳號與推文者 ID；PTT 採近 36 個月滾動視窗（每款上限 25 篇）、Dcard 採近 36 個月滾動視窗（每款上限 12 篇）、momo 採近 24 個月滾動視窗（每款最新 30 則並保留最多 12 則 1–3 星低星回饋）、Yahoo 採近 24 個月滾動視窗（每款最新 30 則），確保過期老評論自動退場。
 
 | 資料來源 | 收錄規模 | 查驗方式 |
 |---|---|---|
-| **PTT 貓板（cat）** | 掃描 **1,360** 串公開非交易貼文，實解 **260** 篇全文與 **5,120** 則推文 | [點此查閱各品項 PTT 原文連結](./AUDIT_EVIDENCE.md#一ptt-貓板原文查驗總表) |
-| **Dcard 寵物板（pet）** | 涵蓋 **59** 款品項，收錄 **147** 篇不重複貼文（共 **293** 筆商品關聯） | [點此查閱各品項 Dcard 原文連結](./AUDIT_EVIDENCE.md#二dcard-寵物板討論查驗總表) |
-| **momo 購物網** | 涵蓋 **61** 款品項（**646** 個上架 SKU），累計 **10,285** 筆已購買家評分與 **568** 則文字心得（含 **39** 則 1–3★ 低星回饋） | [點此查閱各品項 momo 賣場存證](./AUDIT_EVIDENCE.md#三momo-購物網已購買家存證總表) |
-| **Yahoo! 購物中心** | 對應 **936** 個架上賣場，累計 **1,213** 筆已購買家評分（對應銷量 7,972 件）與 **316** 則文字心得 | [點此查閱各品項 Yahoo 賣場存證](./AUDIT_EVIDENCE.md#四yahoo-購物中心已購買家存證總表) |
+| **PTT 貓板（cat）** | 掃描 **4,305** 串公開非交易貼文，實解 **423** 篇全文與 **8,231** 則推文 | [點此查閱各品項 PTT 原文連結](./AUDIT_EVIDENCE.md#一ptt-貓板原文查驗總表) |
+| **Dcard 寵物板（pet）** | 涵蓋 **83** 款品項，收錄 **244** 篇不重複貼文（共 **451** 筆商品關聯） | [點此查閱各品項 Dcard 原文連結](./AUDIT_EVIDENCE.md#二dcard-寵物板討論查驗總表) |
+| **momo 購物網** | 涵蓋 **55** 款品項（**120** 個上架 SKU），累計 **13,895** 筆已購買家評分與 **1,341** 則文字心得（含 **113** 則 1–3★ 低星回饋） | [點此查閱各品項 momo 賣場存證](./AUDIT_EVIDENCE.md#三momo-購物網已購買家存證總表) |
+| **Yahoo! 購物中心** | 對應 **986** 個架上賣場，累計 **1,255** 筆已購買家評分（對應銷量 8,180 件）與 **338** 則文字心得 | [點此查閱各品項 Yahoo 賣場存證](./AUDIT_EVIDENCE.md#四yahoo-購物中心已購買家存證總表) |
 | **社群口碑結構化歸納** | 涵蓋 **68** 款市售商品，聚焦非醫療物理與適口性回饋 | [點此查閱歸納總表](./AUDIT_EVIDENCE.md#五社群口碑結構化歸納總表) ／ [CSV 線上檢視](./data/community-insights-summary.csv) |
 | **農業部寵物食品申報網 Open Data** | 交叉查核 **44** 款貓飼料／主食罐／肉泥之合法申報序號、申報產地與原料表膠類 | [點此查閱農業部申報總表](./AUDIT_EVIDENCE.md#六農業部寵物食品申報交叉查核總表) |
 
@@ -102,16 +102,16 @@
 
 ## 五、免費公開唯讀 API、Remote MCP（7 支工具）＆ AI 照護模組總覽
 
-《喵實測》免費開放台灣 **65 款市售貓砂、貓飼料、主食罐與貓肉泥**的結構化官方規格與六大純軟體 AI 照護工具（`/recommend` AI 選品配對、`/pk` 單貓 A/B 對照、`/household` 多貓帳單、`/adopt-check` 15 年終養壓力測試、`/vet-brief` 回診翻譯官、`/foster-card` 中途看板與送養履歷）——**免 API Key、CORS 全開、零費用、分潤權重固定為 0**：
+《喵實測》免費開放台灣 **88 款市售貓砂、貓飼料、主食罐與貓肉泥**的結構化官方規格與六大純軟體 AI 照護工具（`/recommend` AI 選品配對、`/pk` 單貓 A/B 對照、`/household` 多貓帳單、`/adopt-check` 15 年終養壓力測試、`/vet-brief` 回診翻譯官、`/foster-card` 中途看板與送養履歷）——**免 API Key、CORS 全開、零費用、分潤權重固定為 0**：
 
 | 介面 | 線上網址 | 用途 |
 |---|---|---|
 | **Remote MCP Server** | `https://meowtestlab.com/api/mcp` | 給 Meta Muse、Claude、Cursor、ChatGPT 直接掛載（7 支唯讀工具，Streamable HTTP JSON-RPC 2.0） |
 | **OpenAPI 3.1 規格書** | `https://meowtestlab.com/openapi.json` | Custom GPT Actions、Gemini Gem、n8n、Dify、LangChain 一鍵匯入 |
-| **AI 網站索引檔** | `https://meowtestlab.com/llms.txt` | 供 AI 搜尋引擎與 Agent 快速讀取全站 65 款索引與 /vs/ PK 頁 |
+| **AI 網站索引檔** | `https://meowtestlab.com/llms.txt` | 供 AI 搜尋引擎與 Agent 快速讀取全站 88 款索引與 /vs/ PK 頁 |
 | **商品查詢與規格 API** | `GET https://meowtestlab.com/api/v1/products` | 篩選品類（`food`／`wet`／`litter`／`treat`）、低碳水（`max_carbs`）、低脂（`max_fat`）、低磷（`max_phosphorus`）、無膠（`gum_free`） |
 | **個人化跨品類配對 API** | `POST https://meowtestlab.com/api/v1/recommend` | 依貓檔案推薦四大品類前三名＋7 天換糧表（`commission_weight = 0`，拒收 15 碼晶片號） |
-| **15 年終養壓力測試 API** | `GET https://meowtestlab.com/api/v1/calc/adopt-budget` | 讀取 65 款真實日費中位數估算首月／月均／15 年總額與紅黃綠準備度 |
+| **15 年終養壓力測試 API** | `GET https://meowtestlab.com/api/v1/calc/adopt-budget` | 讀取 88 款真實日費中位數估算首月／月均／15 年總額與紅黃綠準備度 |
 | **行為波動摘要 API** | `POST https://meowtestlab.com/api/v1/visits/summarize` | Leave-One-Out 客觀次數統計（遇 15 碼晶片號強制回 HTTP 400） |
 | **靜態評測 SVG 徽章** | `GET https://meowtestlab.com/api/v1/badge/{id}.svg` | 零 JavaScript、CSP Sandbox 隔離之合作嵌入規格卡 |
 | **補貨日曆 API（含 `.ics`）** | `GET https://meowtestlab.com/api/v1/restock` | 依貓口數、食量或罐數算補貨日、產出 Google Calendar 行程／`RRULE` 循環與 `.ics` 檔 |
